@@ -57,6 +57,35 @@
           "url": "https://example.com"
         }
       ]
+    },
+    {
+      "headline": "SAMPLE: Care for your battery",
+      "points": [
+        "Avoid heat",
+        "Use a good charger",
+        "Update your phone"
+      ],
+      "caption": "SAMPLE fake AI reply. How do you charge? Created with AI",
+      "hashtags": [
+        "#mobile",
+        "#tech",
+        "#battery",
+        "#phone",
+        "#tips"
+      ],
+      "rumour": false,
+      "id": "20261222-112540",
+      "date": "2026-12-22",
+      "status": "test",
+      "topic": "iOS 27.3.1 is here, and the rest of Apple's devices are getting updates too",
+      "image": "images/20261222-112540.jpg",
+      "sample": true,
+      "sources": [
+        {
+          "name": "Source",
+          "url": "https://www.gsmarena.com/ios_2731_is_here_and_the_rest_of_apples_devices_are_getting_updates_too-news-76015.php"
+        }
+      ]
     }
   ]
 }

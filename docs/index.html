@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>My Tech Page</title>
+<style>:root{--bg:#faf6f0;--card:#fff;--text:#2b2a28;--line:#e6ded3}
+@media(prefers-color-scheme:dark){:root{--bg:#222120;--card:#2d2c2a;--text:#f1ede6;--line:#444}}
+body{margin:0 auto;max-width:900px;padding:20px;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif}
+h1,h2{color:#c4633f}.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;overflow-wrap:anywhere}img{width:100%;border-radius:8px}</style></head>
+<body><h1>My Tech Page</h1><div class="card" id="status">Loading…</div><h2>Posts</h2><div class="grid" id="posts"></div>
+<script>
+const el=(tag,text,parent)=>{const e=document.createElement(tag);e.textContent=text||"";parent.append(e);return e};
+const get=f=>fetch("data/"+f,{cache:"no-store"}).then(r=>r.json());
+Promise.all([get("posts.json"),get("status.json")]).then(([p,s])=>{
+ const st=document.getElementById("status");st.textContent="";
+ el("p","Last run: "+(s.last_run||"never"),st);
+ el("p","Steps: "+(s.steps.join(" → ")||"none"),st);
+ el("p","Errors: "+(s.errors.join("; ")||"none"),st);
+ const box=document.getElementById("posts");
+ if(!p.posts.length)el("p","No posts yet.",box);
+ [...p.posts].reverse().forEach(x=>{const c=el("div","",box);c.className="card";
+  if(x.image){const i=el("img","",c);i.src=x.image;i.alt=x.headline}
+  el("h3",x.headline,c);el("p",x.date+" · "+x.status+(x.sample===false?"":" · SAMPLE"),c);el("p",x.caption,c)});
+}).catch(()=>document.getElementById("status").textContent="Could not load data. Open with start.bat.");
+</script></body></html>

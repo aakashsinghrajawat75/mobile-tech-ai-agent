@@ -1,0 +1,62 @@
+{
+  "sample": true,
+  "posts": [
+    {
+      "id": "sample-001",
+      "date": "2026-12-21",
+      "status": "test",
+      "topic": "SAMPLE: Phone battery care",
+      "headline": "SAMPLE: Care for your battery",
+      "points": [
+        "Avoid heat",
+        "Use a good charger",
+        "Update your phone"
+      ],
+      "caption": "SAMPLE caption. Created with AI",
+      "hashtags": [
+        "#mobile",
+        "#tech",
+        "#battery",
+        "#smartphone",
+        "#tips"
+      ],
+      "sources": [
+        {
+          "name": "Sample source",
+          "url": "https://example.com"
+        }
+      ],
+      "rumour": false,
+      "image": null
+    },
+    {
+      "headline": "SAMPLE: Care for your battery",
+      "points": [
+        "Avoid heat",
+        "Use a good charger",
+        "Update your phone"
+      ],
+      "caption": "SAMPLE fake AI reply. How do you charge? Created with AI",
+      "hashtags": [
+        "#mobile",
+        "#tech",
+        "#battery",
+        "#phone",
+        "#tips"
+      ],
+      "rumour": false,
+      "id": "20261221-211050",
+      "date": "2026-12-21",
+      "status": "test",
+      "topic": "SAMPLE: Phone battery care",
+      "image": "images/20261221-211050.jpg",
+      "sample": true,
+      "sources": [
+        {
+          "name": "Source",
+          "url": "https://example.com"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sample": false,
+  "last_run": "2026-12-21T21:10:50+05:30",
+  "steps": [
+    "trend",
+    "writer",
+    "caption",
+    "checker",
+    "thumbnail"
+  ],
+  "providers_used": [],
+  "errors": []
+}

@@ -86,6 +86,35 @@
           "url": "https://www.gsmarena.com/ios_2731_is_here_and_the_rest_of_apples_devices_are_getting_updates_too-news-76015.php"
         }
       ]
+    },
+    {
+      "headline": "SAMPLE: Care for your battery",
+      "points": [
+        "Avoid heat",
+        "Use a good charger",
+        "Update your phone"
+      ],
+      "caption": "SAMPLE fake AI reply. How do you charge? Created with AI",
+      "hashtags": [
+        "#mobile",
+        "#tech",
+        "#battery",
+        "#phone",
+        "#tips"
+      ],
+      "rumour": false,
+      "id": "20261223-010333",
+      "date": "2026-12-23",
+      "status": "test",
+      "topic": "Redmi Note 18 and Note 18 Pro debut with bigger batteries, the Pro switches to MediaTek",
+      "image": "images/20261223-010333.jpg",
+      "sample": true,
+      "sources": [
+        {
+          "name": "Source",
+          "url": "https://www.gsmarena.com/redmi_note_18_and_note_18_pro_debut_with_bigger_batteries_the_pro_switches_to_mediatek-news-76025.php"
+        }
+      ]
     }
   ]
 }

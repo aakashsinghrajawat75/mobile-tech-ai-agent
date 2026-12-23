@@ -115,6 +115,35 @@
           "url": "https://www.gsmarena.com/redmi_note_18_and_note_18_pro_debut_with_bigger_batteries_the_pro_switches_to_mediatek-news-76025.php"
         }
       ]
+    },
+    {
+      "headline": "SAMPLE: Care for your battery",
+      "points": [
+        "Avoid heat",
+        "Use a good charger",
+        "Update your phone"
+      ],
+      "caption": "SAMPLE fake AI reply. How do you charge? Created with AI",
+      "hashtags": [
+        "#mobile",
+        "#tech",
+        "#battery",
+        "#phone",
+        "#tips"
+      ],
+      "rumour": false,
+      "id": "20261224-004426",
+      "date": "2026-12-24",
+      "status": "test",
+      "topic": "New Moto G leaks in official-looking image",
+      "image": "images/20261224-004426.jpg",
+      "sample": true,
+      "sources": [
+        {
+          "name": "Source",
+          "url": "https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php"
+        }
+      ]
     }
   ]
 }

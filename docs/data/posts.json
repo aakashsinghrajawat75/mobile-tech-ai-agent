@@ -144,6 +144,35 @@
           "url": "https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php"
         }
       ]
+    },
+    {
+      "headline": "SAMPLE: Care for your battery",
+      "points": [
+        "Avoid heat",
+        "Use a good charger",
+        "Update your phone"
+      ],
+      "caption": "SAMPLE fake AI reply. How do you charge? Created with AI",
+      "hashtags": [
+        "#mobile",
+        "#tech",
+        "#battery",
+        "#phone",
+        "#tips"
+      ],
+      "rumour": false,
+      "id": "20261225-003647",
+      "date": "2026-12-25",
+      "status": "test",
+      "topic": "My top 5 phones of 2026 - Ivan",
+      "image": "images/20261225-003647.jpg",
+      "sample": true,
+      "sources": [
+        {
+          "name": "Source",
+          "url": "https://www.gsmarena.com/my_top_5_phones_of_2026__ivan-news-75915.php"
+        }
+      ]
     }
   ]
 }

@@ -173,6 +173,35 @@
           "url": "https://www.gsmarena.com/my_top_5_phones_of_2026__ivan-news-75915.php"
         }
       ]
+    },
+    {
+      "headline": "SAMPLE: Care for your battery",
+      "points": [
+        "Avoid heat",
+        "Use a good charger",
+        "Update your phone"
+      ],
+      "caption": "SAMPLE fake AI reply. How do you charge? Created with AI",
+      "hashtags": [
+        "#mobile",
+        "#tech",
+        "#battery",
+        "#phone",
+        "#tips"
+      ],
+      "rumour": false,
+      "id": "20261226-002539",
+      "date": "2026-12-26",
+      "status": "test",
+      "topic": "vivo teases a new Pro Max phone, could belong to the Y600 series",
+      "image": "images/20261226-002539.jpg",
+      "sample": true,
+      "sources": [
+        {
+          "name": "Source",
+          "url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php"
+        }
+      ]
     }
   ]
 }
